@@ -20,6 +20,7 @@ Here are some ideas to get you started:
 
 
 About Me
+
 I'm currently pursuing Diploma in Computer      Engineering.
 I'm currently learning C, C++, HTML and CSS.
 I'm exploring the world of Software Development.
