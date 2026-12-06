@@ -1,4 +1,4 @@
-#👋 Hello, I'm Rushil Kulkarni!
+#👋 Hello, I'm Rushi Kulkarni!
 
 Aspiring Software Engineer | Computer Engineering Student
 I'm a passionate Computer Engineering student from India 🇮🇳. I love learning programming, exploring new technologies, and building creative things.
